@@ -39,7 +39,7 @@ export default function Home() {
             Sou Robson Lopes, estudante de Engenharia de Software. Quero conhecer o trabalho de pessoas de várias profissões e desenvolver soluções para os problemas que elas encontram nas empresas.
           </p>
           <div className="hero-actions">
-            <a className="button primary" href="#projetos">Ver soluções <ArrowDownRight size={18} /></a>
+            <a className="button primary" href="#projetos">Ver projetos <ArrowDownRight size={18} /></a>
             <a className="button ghost" href="https://blog.robsonlopes.tec.br" target="_blank" rel="noreferrer">Ler o blog</a>
           </div>
           <div className="hero-proof"><span>Sistemas úteis</span><span>Processos claros</span><span>Automação</span></div>
@@ -90,12 +90,29 @@ export default function Home() {
         <div className="section-number">02 / PROJETOS</div>
         <article className="project-lab">
           <div>
+            <div className="project-label"><span>DIÁRIO DE TREINOS</span><span>GUARATUBA · PR</span></div>
+            <h3>Ritmo</h3>
+            <p>Comecei alternando um minuto de corrida com dois de caminhada. Hoje já consigo correr 15 minutos seguidos. No Ritmo, organizo os registros do relógio e do celular para acompanhar essa evolução ao longo das semanas.</p>
+            <div className="tech-row"><span>Arquivos FIT</span><span>Strava</span><span>Visualização de dados</span></div>
+          </div>
+          <a className="project-link" href="https://ritmo.robsonlopes.tec.br/">Abrir diário <ArrowUpRight size={16} /></a>
+        </article>
+        <article className="project-lab">
+          <div>
             <div className="project-label"><span>PRIMEIRA VERSÃO · EM VALIDAÇÃO</span><span>FERRAMENTA WEB</span></div>
             <h3>Treino em Card</h3>
             <p>Uma ferramenta que nasceu da minha rotina de corrida e caminhada. Personalize os dados e a foto do treino, acompanhe a prévia e gere um card vertical para os Stories. A primeira versão está recebendo ajustes a partir dos testes no celular.</p>
             <div className="tech-row"><span>JavaScript</span><span>Canvas</span><span>Experiência mobile</span></div>
           </div>
           <a className="project-link" href="/treino/">Criar meu card <ArrowUpRight size={16} /></a>
+        </article>
+        <article className="project-lab">
+          <div>
+            <div className="project-label"><span>AUTOMAÇÃO DE ATENDIMENTO</span></div>
+            <h3>Uma resposta por conversa</h3>
+            <p>Minha caixa de suporte enviava a mesma confirmação a cada mensagem. Com Zoho Mail e Make, passei a identificar conversas novas e a preparar rascunhos com IA para revisão.</p>
+          </div>
+          <a className="project-link" href="mailto:suporte@robsonlopes.tec.br?subject=Automação%20de%20atendimento">Falar sobre o projeto <ArrowUpRight size={16} /></a>
         </article>
         <div className="project-featured">
           <div className="project-copy">
@@ -143,7 +160,7 @@ export default function Home() {
         </article>
         <article className="project-lab">
           <div>
-            <div className="project-label"><span>OPENCode 2 · PYTHON · TESTES</span><span>PROJETO 03</span></div>
+            <div className="project-label"><span>OpenCode 2 · PYTHON · TESTES</span><span>PROJETO 03</span></div>
             <h3>Laboratório de LLMs</h3>
             <p>Três modelos gratuitos receberam a mesma tarefa em sessões isoladas. No benchmark de Python, DeepSeek e Nemotron chegaram a 100/100; o GLM marcou 96/100. Registro método, limites e aprendizados.</p>
             <div className="tech-row"><span>OpenCode</span><span>Python</span><span>Testes automatizados</span></div>
