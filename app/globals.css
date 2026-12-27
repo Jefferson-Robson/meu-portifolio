@@ -195,3 +195,13 @@ footer > span { justify-self: end; color: #77838d; font-size: 11px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+.bench { margin-top:32px; padding:clamp(22px,4vw,48px); background:#0a2541; color:white }
+.bench h2 { margin:0 0 28px; font-size:clamp(32px,4vw,50px); letter-spacing:-.045em }
+.bench > div { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); gap:32px }
+.bench a { display:flex;flex-direction:column;border-top:1px solid #54718f;padding-top:22px }
+.bench small { color:#8dc1ff;letter-spacing:.13em;font:bold 11px monospace }
+.bench h3 { margin:16px 0 0;font-size:26px;letter-spacing:-.03em }
+.bench p { color:#d4e1f1;line-height:1.6;margin:12px 0 24px;font-size:15px }
+.bench strong { display:flex;gap:6px;align-items:center;margin-top:auto;font-size:14px }
+.bench a:is(:hover,:focus-visible) strong { text-decoration:underline;text-underline-offset:5px }

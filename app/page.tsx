@@ -88,6 +88,23 @@ export default function Home() {
 
       <section className="projects" id="projetos">
         <div className="section-number">02 / PROJETOS</div>
+        <section className="bench" aria-labelledby="bench-title">
+          <h2 id="bench-title">Em laboratório</h2>
+          <div>
+            <a href="https://blog.robsonlopes.tec.br/artigos/estudio-robson/">
+              <small>VÍDEO · EM TESTE</small>
+              <h3>Estúdio Robson</h3>
+              <p>Um corte pode parecer perfeito na tela e soar estranho no fone. Estou usando meus Reels para testar cortes, legendas e edição com IA.</p>
+              <strong>Ver os bastidores <ArrowUpRight size={16} /></strong>
+            </a>
+            <a href="https://blog.robsonlopes.tec.br/artigos/robson-access/">
+              <small>ESP32 · PLANEJAMENTO</small>
+              <h3>Robson Access</h3>
+              <p>O que um portão deve fazer se a câmera falhar? Estou desenhando o primeiro teste de controle de acesso com uma luz no lugar da fechadura.</p>
+              <strong>Ler o plano de testes <ArrowUpRight size={16} /></strong>
+            </a>
+          </div>
+        </section>
         <article className="project-lab">
           <div>
             <div className="project-label"><span>DIÁRIO DE TREINOS</span><span>GUARATUBA · PR</span></div>
@@ -196,6 +213,7 @@ export default function Home() {
             <a href="https://www.linkedin.com/in/jefferson-robson-a0466b265/" target="_blank" rel="noreferrer">
               <Network size={18} /> LinkedIn <ArrowUpRight size={14} />
             </a>
+            <a href="https://www.instagram.com/jefferson.robson/">Instagram <ArrowUpRight size={14} /></a>
             <a href="https://github.com/Jefferson-Robson" target="_blank" rel="noreferrer">
               <GitBranch size={18} /> GitHub <ArrowUpRight size={14} />
             </a>
